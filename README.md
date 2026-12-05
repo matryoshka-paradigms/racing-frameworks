@@ -1,6 +1,6 @@
 # Racing Frameworks
 
-How to win motor races, as short versioned decisions for an agent that helps a driver, a mechanic or a race engineer. This repository holds the Agent Skill, the overview and the server description. It holds no node text and no data rows: the rows are on the dataset card, and node text is served over MCP by invitation.
+How to win motor races, as concise versioned decisions for an agent that helps a driver, a mechanic or a race engineer. This repository holds the Agent Skill, the overview and the server description. It holds no node text and no data rows: the rows are on the dataset card, and node text is served over MCP by invitation.
 
 - **Dataset card, with the free top of the framework and every handle:** https://huggingface.co/datasets/Matryoshka-Paradigms/racing-frameworks
 - **Endpoint:** `https://racing-frameworks.matryoshka-paradigms.workers.dev/mcp` (MCP, streamable HTTP; sign-in by personal invitation)

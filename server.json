@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.matryoshka-paradigms/racing-frameworks",
   "title": "Racing Frameworks",
-  "description": "How to win motor races, as short cited decisions. AI-drafted beta. Nodes by invitation.",
+  "description": "How to win motor races, as concise cited decisions. AI-drafted beta. Nodes by invitation.",
   "version": "2026.12.05",
   "websiteUrl": "https://matryoshkaparadigms.com/",
   "repository": {
