@@ -1,4 +1,4 @@
-# License: Racing Frameworks, version 1.1.0
+# License: Racing Frameworks, version 1.1.1
 
 **Free top** (the text on the dataset card: the root, the order, the safety floor with its four triggers, and the map) is licensed under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0), https://creativecommons.org/licenses/by-nd/4.0/. You may copy and redistribute it in any medium or format, for any purpose, provided you credit "Joseph McHenry, Racing Frameworks" and link to the card, and you do not distribute modified versions of it.
 

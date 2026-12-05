@@ -1,6 +1,6 @@
 # What is left
 
-Document version 1.1.0 covers 31 of the framework's 72 cells.
+Document version 1.1.1 covers 31 of the framework's 72 cells.
 
 ## Cells with nodes
 
@@ -84,7 +84,7 @@ Some workshop practice on metals, joining, fasteners and plumbing is carried und
 
 ## Also left
 
-- A second source for the 104 single-source nodes. The kart material rests on one book.
+- A second author for the 104 single-source nodes. The kart material rests on one book.
 - Line-by-line human review (series 2).
 - A signature on the fingerprint list.
 - Books in the library still being read.
