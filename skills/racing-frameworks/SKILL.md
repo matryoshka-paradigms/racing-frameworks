@@ -1,6 +1,6 @@
 ---
 name: racing-frameworks
-description: How to win motor races, as short versioned decisions drawn from named racing and engineering books, for cars, karts and motorcycles. Use when the user drives, rides, prepares or engineers a racing vehicle (or a simulator of one) and has to decide something about braking, the line, where to look, set-up, tyres, chassis, preparation, testing, strategy or coaching. The top of the framework is free and is in this skill. The nodes are served over MCP by invitation. Do not use for road driving advice. It is not an engineer's sign-off and does not replace one.
+description: How to win motor races, as concise versioned decisions drawn from named racing and engineering books, for cars, karts and motorcycles. Use when the user drives, rides, prepares or engineers a racing vehicle (or a simulator of one) and has to decide something about braking, the line, where to look, set-up, tyres, chassis, preparation, testing, strategy or coaching. The top of the framework is free and is in this skill. The nodes are served over MCP by invitation. Do not use for road driving advice. It is not an engineer's sign-off and does not replace one.
 ---
 
 # Racing Frameworks
