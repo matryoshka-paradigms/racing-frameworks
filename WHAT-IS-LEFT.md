@@ -86,6 +86,7 @@ A link from a node to one of these says the place is not yet cut.
 
 ## Also left
 
+- A plan from where a person is to their goal. 1.2.0 holds 13 decisions on a driver's path (`driver/career`) and none yet on an engineer's or a mechanic's. The service takes the goal in a line and keeps no record of progress toward it.
 - A second author for the 794 single-source nodes. One book in the library is written for karts.
 - The points marked "Open in 1.2" on 38 nodes, where the authors differ or leave something unsettled.
 - Validation of the 16 working nodes.
